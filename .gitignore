@@ -1,0 +1,9 @@
+out/
+obj/
+bin/
+*.exe
+*.dll
+*.vpatch
+data.win*
+*.zip
+*.map

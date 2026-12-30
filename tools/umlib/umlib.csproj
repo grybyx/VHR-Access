@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Library</OutputType>
+    <AssemblyName>UndertaleModLib</AssemblyName>
+    <LangVersion>13.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <NoWarn>1591;CS8632;CS0618;CS8600;CS8601;CS8602;CS8603;CS8604;CS8618;CS8625</NoWarn>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="src/UndertaleModLib/**/*.cs" />
+    <Compile Include="stubs/*.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="ua.csproj" />
+  </ItemGroup>
+</Project>
